@@ -23,3 +23,7 @@ The Node server serves the production build from `dist` and exposes `/healthz`.
 
 ## Prototype limits
 Routes, durations, prices and contact details are demonstration content. This site does not provide live availability, confirmed offers, booking, account creation, payment processing, newsletter delivery or customer support integrations. Replace all sample details with verified business data and connect the required services before accepting customers.
+
+## Support the developer
+
+[Donate via Telegram](https://t.me/willinh023) · Message @willinh023 for donation details.
